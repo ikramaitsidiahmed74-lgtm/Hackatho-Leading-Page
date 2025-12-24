@@ -1,0 +1,742 @@
+/* la parie de HOUSSAM */
+
+:root {
+  --purper-darck: #2f0056;
+  --sage-gris: #f5f5f5;
+  --Royal-purple: #2f0056;
+  --Very-Pale-lavender: #f5e9ff;
+  --light: #f5f5f5;
+  --black: #000000;
+  --purple-deep: #2f0056;
+  --gris-bleu-ardoise: #f5f5f5;
+  --sage-gris: #f5f5f5;
+  --light: #ffffff;
+  --gris: #f5f5f5;
+  
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+
+header {
+  background-color: var(--sage-gris);
+  box-shadow: 0 2px 10px (var(--gris-bleu-ardoise)) (0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  color: #474747;
+  font-weight: 800;
+  transition: 1s;
+  font-weight: 800;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+.nav-links a {
+  color: #393838;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #a397b8;
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+.Signin {
+  border: none;
+  font-weight: bold;
+  background: none;
+  color: rgb(53, 51, 51);
+  font-weight: bold;
+}
+.cta-button {
+  font-size: 1rem;
+  background-color: #3a1d5a;
+  color: #ffffff;
+  border-radius: 10px;
+  height: 40px;
+  width: 150px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.5s;
+  box-shadow: 3px 5px 10px (var(--gris-bleu-ardoise));
+}
+
+.cta-button,
+.Signin {
+  font-size: 1rem;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  color: var(--purper-darck);
+  background-color: #f4e9ff;
+  transform: scale(1.1);
+  box-shadow: 3px 5px 10px (var(--black));
+}
+.Signin:hover {
+  color: var(--purple-deep);
+  transform: scale(1.1);
+}
+
+/* Partie de ZAKARIA */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif, sans-serif;
+  background-color: rgb(211, 141, 211);
+}
+* {
+  box-sizing: border-box;
+}
+.hero-section {
+  margin: 0 auto;
+  position: relative;
+  min-height: 80vh;
+  color: black;
+  background: #f5f5f5;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.hero-content {
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 600px;
+  text-align: left;
+  display: flexbox;
+}
+
+.hero-content h2 {
+  margin: 0 0 16px 0;
+  font-size: 2.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.hero-content h3 {
+  margin: 0 0 18px 0;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+.hero-content p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.btn-group {
+  gap: 20px;
+}
+
+.btn1 .btn-primary,
+.btn-secondary {
+  padding: 14px 32px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+.btn-primary {
+  border: 2px solid var(--purper-darck);
+  border-radius: 15px;
+  background: rgb(116, 35, 116);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--Royal-purple);
+}
+.btn-secondary {
+  border: 2px solid var(--purper-darck);
+  border-radius: 15px;
+  background: white;
+  color: var(--purple-deep);
+}
+.btn-secondary:hover {
+  background: var(--gris-bleu-ardoise);
+}
+.image {
+  margin: auto;
+  position: relative;
+  transform: scale(0.8);
+  background: url(./Group\ 38758.png) no-repeat center center;
+  display: flex;
+  align-items: right;
+  justify-content: right;
+  padding: 50px;
+}
+
+#daigram {
+  padding: 6Opx 60px;
+  margin: 60px 60px;
+  width: 80%;
+  height: 80%;
+  right: 100%;
+  left: 60%;
+  object-fit: contain;
+}
+
+body {
+  font-family: "Montserrat", Arial, sans-serif;
+  background: #f8f8fa;
+}
+
+.card {
+  position: absolute;
+  box-sizing: border-box;
+  transform: scale(0.6);
+  top: 300px;
+  left: -60px;
+  width: 360px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.03);
+  padding: 20px;
+  z-index: 10;
+}
+
+.card h2 {
+  color: #4a2051;
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+
+.avatars {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.avatars img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: contain;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+}
+
+form input {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #efe4ff;
+  padding: 18px 16px;
+  margin-bottom: 18px;
+  font-size: 1rem;
+  color: #4a2051;
+  outline: none;
+}
+
+form input::placeholder {
+  color: #b6a3d8;
+}
+
+form button {
+  width: 100%;
+  padding: 18px 0;
+  background: #2c0255;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.12rem;
+  cursor: pointer;
+  margin-top: 8px;
+  font-weight: 500;
+}
+/* Code CSS */
+.crypto-card {
+  position: absolute;
+  box-sizing: border-box;
+  background: url(./Group\ 38758.png) no-repeat center center;
+  transform: scale(0.9);
+  top: -20px;
+  right: -50px;
+  width: 360px;
+  background: #faf8fc;
+  border-radius: 16px;
+  padding: 20px 20px;
+  box-shadow: 0 2px 16px rgba(144, 100, 205, 0.09);
+  font-family: "Inter", Arial, sans-serif;
+  margin: 20px auto;
+}
+.crypto-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.crypto-icon {
+  font-size: 28px;
+  background: orange;
+}
+.crypto-title {
+  font-weight: bold;
+  color: #7c3aed;
+}
+.crypto-status {
+  font-size: 14px;
+  color: #222;
+  margin-left: auto;
+}
+.crypto-up {
+  color: #16bb61;
+  font-weight: bold;
+}
+.crypto-chart {
+  width: 40px;
+  height: 24px;
+  background: url("chart.png") no-repeat center center;
+}
+.crypto-actions {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.buy-btn,
+.sell-btn {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: none;
+  background: #f3ebfa;
+  color: #442c6e;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.buy-btn.active {
+  background: #5f3aef;
+  color: #fff;
+}
+.crypto-fields {
+  background: #f2e9fa;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.crypto-fields label {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: #5f3aef;
+  gap: 10px;
+}
+.amount-input,
+.price-input {
+  width: 75px;
+  background: #fff;
+  border: 1px solid #ded1fa;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 16px;
+  color: #222;
+  margin-right: 6px;
+}
+.crypto-leverage {
+  display: flex;
+  justify-content: space-between;
+  gap: 7px;
+}
+.crypto-leverage button {
+  flex: 1;
+  background: #ede6f9;
+  color: #5644ac;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 0;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.crypto-leverage button:hover {
+  background: #c2a7ef;
+  color: #fff;
+}
+
+/* Partie de IKRAAM */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: beige;
+  color: black;
+}
+.management {
+  background-color: var(--gris);
+  color: black;
+  padding: 50px 50px;
+}
+.manage h2 {
+  color: black;
+  text-align: center;
+  font-size: 53px;
+  padding: 5px 5px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+.mana h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 53px;
+  font-weight: 700;
+  color: #7907d6;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #7907d6; /* cursor */
+  animation: typing 3s steps(20, end), blink 0.6s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.regroupe-h {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+.list-mangement {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 40px;
+}
+.task {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.task h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+.task p {
+  font-family: "Poppins";
+  font-size: 20px;
+  white-space: nowrap;
+  margin-top: 10px;
+}
+.p.ikaram {
+  color: var(--black);
+}
+
+.cadre {
+  width: 350px;
+  height: 250px;
+  background: white;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.cadre:hover {
+  animation: pulse 0.5s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.cadre img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+.qst h2 {
+  color: black;
+  text-align: center;
+  font-size: 53px;
+  padding: 5px 5px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+.qst-t h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 53px;
+  font-weight: 700;
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #7907d6; /* cursor */
+  animation: typing 3s steps(20, end), blink 0.6s step-end infinite;
+  color: #7907d6;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+.question-h {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin-top: -20px;
+  margin-left: 200px;
+}
+
+/* LA DEUXIEME partie HOUSSAM */
+
+.faq-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background: #f7f7f7;
+  flex-wrap: wrap;
+}
+
+/* titre question n */
+.faq-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  margin-left: 300px;
+}
+
+.faq-title span {
+  color: #8a3ffc; /* Violet */
+}
+
+/* Box */
+.faq-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  width: 500px;
+}
+
+/* Items */
+.faq-item {
+  background: #f4e9ff;
+  padding: 18px 20px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-answer {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #555;
+  display: none;
+}
+
+.arrow {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Image */
+.faq-image img {
+  width: 380px;
+  max-width: 100%;
+  margin-right: 35px;
+  margin-top: 120px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .faq-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .faq-box {
+    width: 100%;
+    max-width: 550px;
+  }
+}
+
+/* Partie de LEILA */
+footer {
+  background-color: #2f0056;
+
+  width: 100%;
+  height: max-content;
+  left: 0;
+  bottom: 0%;
+  text-align: center;
+  padding: 50px 0;
+}
+.img img {
+  position: relative;
+  margin: 0 auto 10px;
+  padding: 10px 0px;
+  top: -40px;
+}
+
+.p.leila {
+  color: var(--Very-Pale-lavender);
+}
+.paragraph1 p {
+  color: #f4e9ff;
+  font-family: "DM sans";
+  font-size: 19.48px;
+  margin-top: -10px;
+}
+.paragraph2 p {
+  margin-top: 10px;
+  color: #f4e9ff;
+}
+.paragraph3 p {
+  color: var(--light);
+  margin-top: 20px;
+}
+.footer-links a {
+  color: var(--light);
+  font-family: "Times New Roman", Times, serif;
+  text-decoration: none;
+  margin: 0 30px;
+  top: 100px;
+}
+.social-icons a {
+  color: var(--light);
+  font-size: 25px;
+  gap: 60;
+  margin: 0 15px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.footer-links a {
+  transition: 0.3s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: var(--Royal-purple);
+  transform: scale(1.1);
+}
+
+.social-icons a {
+  transition: 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1) rotate(10deg);
+  color: var(--Very-Pale-lavender);
+}
+
+
+
